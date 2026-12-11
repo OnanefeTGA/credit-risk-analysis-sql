@@ -36,9 +36,9 @@ Roughly **22%** of loans in the portfolio end in default. Each default means los
 ## Files
 | File | What it is |
 |---|---|
-| `Credit_risk_analysis.sql` | Cleaning and analysis queries (MySQL) |
-| `credit_risk_messy_cleaned.csv` | Cleaned dataset (32,475 loans) |
-| `Credit_Risk_Report.docx` | Written report: situation, complication, resolution |
+| [Credit_risk_analysis.sql](Credit_risk_analysis.sql) | Cleaning and analysis queries (MySQL) |
+| [credit_risk_messy_cleaned.csv](credit_risk_messy_cleaned.csv) | Cleaned dataset (32,475 loans) |
+| [Credit Risk Report.docx](Credit%20Risk%20Report.docx) | Written report: situation, complication, resolution |
 | `photo_5827862564879143503_y.jpg` | Power BI dashboard screenshot |
 
 ## Tools
